@@ -1,0 +1,564 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@example.com",
+      "role": "admin",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=mfgwl6"
+    },
+    {
+      "id": "2",
+      "name": "Manager User",
+      "email": "manager@example.com",
+      "role": "manager",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=ivfw9"
+    },
+    {
+      "id": "3",
+      "name": "Mentor User",
+      "email": "mentor@example.com",
+      "role": "mentor",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=rfwxl",
+      "managerId": "2"
+    },
+    {
+      "id": "4",
+      "name": "New Hire User",
+      "email": "newhire@example.com",
+      "role": "new-hire",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=yj5ti",
+      "managerId": "2"
+    },
+    {
+      "id": "5",
+      "name": "Jan",
+      "email": "jan@example.com",
+      "role": "manager",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=a2s8l"
+    },
+    {
+      "id": "6",
+      "name": "Claudio",
+      "email": "claudio@example.com",
+      "role": "mentor",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=k4ahx",
+      "managerId": "5"
+    },
+    {
+      "id": "7",
+      "name": "Janna",
+      "email": "janna@example.com",
+      "role": "new-hire",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=5blcm",
+      "managerId": "5"
+    },
+    {
+      "id": "fdc8cdg",
+      "name": "student1",
+      "email": "student1@gmail.com",
+      "role": "new-hire",
+      "managerId": "2",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=v71agk"
+    },
+    {
+      "id": "5f5b7a8",
+      "name": "student2",
+      "email": "student2@gmail.com",
+      "role": "new-hire",
+      "managerId": "2",
+      "avatar": "https://api.dicebear.com/7.x/avataaars/svg?seed=8wvk58"
+    }
+  ],
+  "taskTemplates": [
+    {
+      "id": "template-1",
+      "name": "Company Policies & Compliance Acknowledgment",
+      "description": "Review and accept all mandatory company policies including IT security, data privacy, code of conduct, and workplace safety regulations",
+      "deliverables": [
+        "Signed IT Security Policy acknowledgment",
+        "Signed Data Privacy Policy acknowledgment",
+        "Signed Code of Conduct acknowledgment"
+      ],
+      "estimatedEffort": 1,
+      "createdBy": "1",
+      "createdByRole": "admin",
+      "createdAt": "2025-05-01T00:00:00.000Z"
+    },
+    {
+      "id": "template-2",
+      "name": "IT Setup & System Access",
+      "description": "Set up workstation, request necessary software licenses, configure VPN, email, and get access to all required internal tools and systems",
+      "deliverables": [
+        "Workstation setup confirmation",
+        "VPN and remote access configured",
+        "All required tool access verified"
+      ],
+      "estimatedEffort": 2,
+      "createdBy": "2",
+      "createdByRole": "manager",
+      "createdAt": "2025-05-02T00:00:00.000Z"
+    },
+    {
+      "id": "template-3",
+      "name": "Mandatory Compliance Training",
+      "description": "Complete all required compliance training courses including information security awareness, anti-harassment, workplace safety, and data handling procedures",
+      "deliverables": [
+        "Training completion certificates",
+        "Post-training assessment scores",
+        "Signed training acknowledgment form"
+      ],
+      "estimatedEffort": 3,
+      "createdBy": "1",
+      "createdByRole": "admin",
+      "createdAt": "2025-05-03T00:00:00.000Z"
+    },
+    {
+      "id": "template-4",
+      "name": "Team Introduction & Orientation",
+      "description": "Meet key team members, understand the organizational structure, attend orientation sessions, and learn about team workflows and communication channels",
+      "deliverables": [
+        "Completed intro meetings with team members",
+        "Orientation session attendance record",
+        "Team communication channels joined"
+      ],
+      "estimatedEffort": 3,
+      "createdBy": "2",
+      "createdByRole": "manager",
+      "createdAt": "2025-05-04T00:00:00.000Z"
+    },
+    {
+      "id": "template-5",
+      "name": "Benefits & HR Documentation",
+      "description": "Complete benefits enrollment, submit required HR documents, set up payroll information, and review employee handbook",
+      "deliverables": [
+        "Benefits enrollment confirmation",
+        "Tax and payroll forms submitted",
+        "Emergency contact information submitted"
+      ],
+      "estimatedEffort": 2,
+      "createdBy": "1",
+      "createdByRole": "admin",
+      "createdAt": "2025-05-05T00:00:00.000Z"
+    },
+    {
+      "id": "template-6",
+      "name": "Role-Specific Onboarding",
+      "description": "Complete role-specific training, understand team projects and codebase (for engineers), learn department-specific tools, and shadow a senior team member",
+      "deliverables": [
+        "Role-specific training completion",
+        "Shadow session summary",
+        "First contribution or deliverable in role"
+      ],
+      "estimatedEffort": 5,
+      "createdBy": "2",
+      "createdByRole": "manager",
+      "createdAt": "2025-05-06T00:00:00.000Z"
+    }
+  ],
+  "personalizedTasks": [
+    {
+      "id": "task-1",
+      "templateId": "template-1",
+      "name": "Review & Accept Company Policies",
+      "description": "Read and acknowledge all mandatory company policies",
+      "expandedDescription": "# Task: Review & Accept Company Policies\n\nWelcome to the team! Before you begin your work, you need to review and formally acknowledge the company's core policies. This is a mandatory step for all new employees and is critical for legal compliance and workplace safety.\n\n## Why This Matters\nUnderstanding company policies protects both you and the organization. These policies outline expected behavior, data handling procedures, and your rights as an employee. Completing this promptly is a **high-priority** task.\n\n## What You Need To Do\n\n### 1. IT Security Policy (Estimated: 30 minutes)\n- Read the IT Security Policy document available on the company intranet\n- Understand the rules around password management, device security, and acceptable use of company systems\n- Pay special attention to sections on phishing awareness and incident reporting\n- Sign the digital acknowledgment form\n\n### 2. Data Privacy Policy (Estimated: 30 minutes)\n- Review the Data Privacy and Protection Policy\n- Understand how the company collects, stores, and processes personal and customer data\n- Learn about your responsibilities under GDPR/data protection regulations\n- Sign the digital acknowledgment form\n\n### 3. Code of Conduct (Estimated: 30 minutes)\n- Read the Employee Code of Conduct\n- Understand workplace behavior expectations, conflict of interest guidelines, and ethical standards\n- Review the whistleblower and reporting procedures\n- Sign the digital acknowledgment form\n\n## Deliverables\n1. **Signed IT Security Policy acknowledgment** — Digital signature confirming you've read and understood the policy\n2. **Signed Data Privacy Policy acknowledgment** — Digital signature confirming compliance commitment\n3. **Signed Code of Conduct acknowledgment** — Digital signature confirming you agree to abide by the code\n\n## Tips\n- Take your time reading each policy — don't just skim\n- Note down any questions you have and discuss them with your manager or HR\n- Keep copies of your signed acknowledgments for your records",
+      "deliverables": [
+        "Signed IT Security Policy acknowledgment",
+        "Signed Data Privacy Policy acknowledgment",
+        "Signed Code of Conduct acknowledgment"
+      ],
+      "assignedTo": "4",
+      "difficulty": 1,
+      "priority": 5,
+      "estimatedEffort": 1,
+      "status": "completed",
+      "dependencies": [],
+      "startDate": "2025-05-15T00:00:00.000Z",
+      "dueDate": "2025-05-16T00:00:00.000Z",
+      "completedDate": "2025-05-15T00:00:00.000Z",
+      "isOnTime": true,
+      "attachments": [],
+      "createdBy": "2",
+      "createdAt": "2025-05-10T00:00:00.000Z",
+      "completionNotes": "All three policies reviewed and digitally signed. No questions or concerns.",
+      "reviewId": "review-1"
+    },
+    {
+      "id": "task-2",
+      "templateId": "template-2",
+      "name": "Set Up Workstation & System Access",
+      "description": "Configure your laptop, set up VPN, email, and request access to all required tools",
+      "expandedDescription": "# Task: Set Up Workstation & System Access\n\nYour workstation is the foundation of your daily work. This task ensures you have all the necessary tools, access, and configurations to be productive from day one.\n\n## Why This Matters\nWithout proper system access, you won't be able to collaborate with your team, access code repositories, or use essential company tools. This is a **high-priority** setup task.\n\n## What You Need To Do\n\n### 1. Laptop & Hardware Setup (Day 1)\n- Unbox and power on your company laptop\n- Complete the initial OS setup using the credentials provided by IT\n- Connect to the office Wi-Fi network (credentials in your welcome packet)\n- Install required software from the company's approved software portal\n- Verify your printer and display connections work\n\n### 2. VPN & Remote Access Setup (Day 1)\n- Download and install the company VPN client\n- Configure VPN using the setup guide from IT\n- Test VPN connectivity from outside the office network\n- Set up multi-factor authentication (MFA) for VPN access\n\n### 3. Email & Communication Tools (Day 1)\n- Log into your company email account\n- Set up your email signature using the company template\n- Install and configure Microsoft Teams / Slack\n- Join your team's communication channels\n- Update your profile with a photo and contact information\n\n### 4. Internal Tools & Platform Access (Day 2)\n- Request access to the following systems through the IT portal:\n  - HR Self-Service Portal\n  - Time & Attendance System\n  - Expense Management System\n  - Company Intranet / Knowledge Base\n  - Project Management Tool (Jira/Asana)\n- Verify you can log into each system successfully\n\n## Deliverables\n1. **Workstation setup confirmation** — Screenshot showing all required software installed\n2. **VPN and remote access configured** — Confirmation of successful VPN test\n3. **All required tool access verified** — Checklist of all tools with access status\n\n## Need Help?\nIf you encounter any issues, contact the IT Help Desk at helpdesk@company.com or use the support chat on the intranet.",
+      "deliverables": [
+        "Workstation setup confirmation",
+        "VPN and remote access configured",
+        "All required tool access verified"
+      ],
+      "assignedTo": "4",
+      "difficulty": 2,
+      "priority": 5,
+      "estimatedEffort": 2,
+      "status": "completed",
+      "dependencies": [
+        "task-1"
+      ],
+      "startDate": "2025-05-16T00:00:00.000Z",
+      "dueDate": "2025-05-18T00:00:00.000Z",
+      "completedDate": "2025-05-17T00:00:00.000Z",
+      "isOnTime": true,
+      "attachments": [],
+      "createdBy": "2",
+      "createdAt": "2025-05-10T00:00:00.000Z",
+      "completionNotes": "Laptop configured, VPN tested successfully, all tool access verified. Had to contact IT for Jira access which was resolved within 2 hours.",
+      "reviewId": "review-4"
+    },
+    {
+      "id": "task-3",
+      "templateId": "template-3",
+      "name": "Complete Mandatory Compliance Training",
+      "description": "Finish all required compliance training courses and assessments",
+      "expandedDescription": "# Task: Complete Mandatory Compliance Training\n\nAll employees are required to complete a set of mandatory training courses within their first two weeks. These courses cover essential topics related to workplace safety, data protection, and professional conduct.\n\n## Why This Matters\nCompliance training is not optional — it's a legal and regulatory requirement. Completing these courses protects you, your colleagues, and the company. This task has **medium priority** but must be completed within the deadline.\n\n## Training Courses to Complete\n\n### 1. Information Security Awareness (Estimated: 90 minutes)\n- **Platform:** Company Learning Management System (LMS)\n- **Content:** Phishing identification, password best practices, secure file sharing, incident reporting\n- **Assessment:** 20-question quiz — minimum score of 80% required to pass\n- **Certificate:** Download and save your completion certificate\n\n### 2. Anti-Harassment & Workplace Respect (Estimated: 60 minutes)\n- **Platform:** Company LMS\n- **Content:** Recognizing harassment, reporting procedures, bystander intervention, creating an inclusive workplace\n- **Assessment:** Scenario-based quiz — must achieve 100% to pass\n- **Certificate:** Download and save your completion certificate\n\n### 3. Workplace Health & Safety (Estimated: 45 minutes)\n- **Platform:** Company LMS\n- **Content:** Emergency evacuation procedures, fire safety, ergonomic workstation setup, first aid basics\n- **Assessment:** 15-question quiz — minimum score of 85% required\n- **Certificate:** Download and save your completion certificate\n\n### 4. Data Handling & GDPR Fundamentals (Estimated: 60 minutes)\n- **Platform:** Company LMS\n- **Content:** Data classification, handling sensitive information, GDPR rights, data breach procedures\n- **Assessment:** 25-question quiz — minimum score of 80% required\n- **Certificate:** Download and save your completion certificate\n\n## Deliverables\n1. **Training completion certificates** — Download certificates from each course and keep them for your records\n2. **Post-training assessment scores** — Ensure you meet the minimum passing score for each course\n3. **Signed training acknowledgment form** — Sign the form confirming you've completed all mandatory training\n\n## Tips\n- Block out focused time on your calendar for each course\n- Take notes — the content will be useful in your day-to-day work\n- If you fail an assessment, you can retake it after a 24-hour waiting period",
+      "deliverables": [
+        "Training completion certificates",
+        "Post-training assessment scores",
+        "Signed training acknowledgment form"
+      ],
+      "assignedTo": "4",
+      "difficulty": 2,
+      "priority": 4,
+      "estimatedEffort": 3,
+      "status": "in-progress",
+      "dependencies": [
+        "task-1"
+      ],
+      "startDate": "2025-05-17T00:00:00.000Z",
+      "dueDate": "2025-05-22T00:00:00.000Z",
+      "attachments": [],
+      "createdBy": "2",
+      "createdAt": "2025-05-10T00:00:00.000Z"
+    },
+    {
+      "id": "task-4",
+      "templateId": "template-4",
+      "name": "Team Introduction & Orientation Meetings",
+      "description": "Schedule and attend introduction meetings with your team and key stakeholders",
+      "expandedDescription": "# Task: Team Introduction & Orientation Meetings\n\nBuilding relationships with your team is one of the most important parts of your onboarding. This task helps you understand who does what, how the team collaborates, and where you fit in.\n\n## Why This Matters\nKnowing your teammates and stakeholders accelerates your ability to contribute. Strong relationships from day one lead to better collaboration and faster problem-solving.\n\n## What You Need To Do\n\n### 1. Attend Company Orientation Session (Day 2-3)\n- Attend the scheduled company-wide orientation session\n- Learn about company history, mission, values, and organizational structure\n- Meet other new hires joining around the same time\n- Note: This session is pre-scheduled — check your calendar invite\n\n### 2. Schedule 1:1 Meetings with Team Members (Week 1)\n- Schedule 30-minute intro meetings with at least 5 team members\n- Include your direct teammates, your mentor, and at least one person from a cross-functional team\n- Prepare a brief self-introduction (your background, role, interests)\n- Ask each person: What do they do? How does your role interact with theirs? Any tips for a new hire?\n\n### 3. Join Team Communication Channels (Day 1-2)\n- Join all relevant Slack/Teams channels for your team\n- Introduce yourself in the team's general channel\n- Subscribe to relevant email distribution lists\n\n### 4. Review Organizational Chart (Day 2)\n- Review the company org chart on the intranet\n- Identify your reporting line: who you report to, who reports to your manager\n- Understand the structure of your department and adjacent teams\n\n## Deliverables\n1. **Completed intro meetings with team members** — Brief summary of each meeting (2-3 bullet points per person)\n2. **Orientation session attendance record** — Confirmation that you attended the orientation\n3. **Team communication channels joined** — List of channels you've joined with confirmation",
+      "deliverables": [
+        "Completed intro meetings with team members",
+        "Orientation session attendance record",
+        "Team communication channels joined"
+      ],
+      "assignedTo": "4",
+      "difficulty": 2,
+      "priority": 3,
+      "estimatedEffort": 3,
+      "status": "assigned",
+      "dependencies": [
+        "task-2"
+      ],
+      "startDate": "2025-05-19T00:00:00.000Z",
+      "dueDate": "2025-05-23T00:00:00.000Z",
+      "attachments": [],
+      "createdBy": "2",
+      "createdAt": "2025-05-10T00:00:00.000Z"
+    },
+    {
+      "id": "task-5",
+      "templateId": "template-5",
+      "name": "Complete Benefits Enrollment & HR Paperwork",
+      "description": "Enroll in benefits, submit tax forms, and complete all required HR documentation",
+      "expandedDescription": "# Task: Complete Benefits Enrollment & HR Paperwork\n\nThis task covers all the essential HR documentation and benefits enrollment that must be completed within your first 30 days of employment.\n\n## Why This Matters\nMissing the benefits enrollment window means you'll have to wait until the next open enrollment period. Completing tax and payroll forms promptly ensures you get paid correctly and on time.\n\n## What You Need To Do\n\n### 1. Benefits Enrollment (Complete within 30 days)\n- Log into the HR Self-Service Portal\n- Review available benefits packages:\n  - Health insurance (medical, dental, vision)\n  - Life insurance and disability coverage\n  - Retirement/401(k) plan — note the company match percentage\n  - Employee Stock Purchase Plan (if applicable)\n  - Wellness programs and gym membership subsidies\n- Select your benefits and add any dependents\n- Confirm and submit your enrollment\n\n### 2. Tax & Payroll Forms (Week 1)\n- Complete your W-4 form (federal tax withholding)\n- Complete state tax withholding form (if applicable)\n- Set up direct deposit — provide bank account information\n- Verify your first pay date on the payroll calendar\n\n### 3. Emergency Contact & Personal Information (Week 1)\n- Update your emergency contact information in the HR portal\n- Verify your personal details (address, phone, email) are correct\n- Upload a photo for your employee badge/profile\n- Review and sign the employee handbook acknowledgment\n\n## Deliverables\n1. **Benefits enrollment confirmation** — Screenshot or confirmation email showing your enrollment selections\n2. **Tax and payroll forms submitted** — Confirmation that W-4 and direct deposit are set up\n3. **Emergency contact information submitted** — Confirmation from the HR portal\n\n## Important Deadlines\n- Benefits enrollment: Must be completed within **30 days** of your start date\n- Tax forms: Should be completed within **Week 1** to avoid payroll delays\n- Emergency contacts: Must be submitted within **Week 1**",
+      "deliverables": [
+        "Benefits enrollment confirmation",
+        "Tax and payroll forms submitted",
+        "Emergency contact information submitted"
+      ],
+      "assignedTo": "4",
+      "difficulty": 1,
+      "priority": 4,
+      "estimatedEffort": 2,
+      "status": "assigned",
+      "dependencies": [],
+      "startDate": "2025-05-15T00:00:00.000Z",
+      "dueDate": "2025-06-14T00:00:00.000Z",
+      "attachments": [],
+      "createdBy": "2",
+      "createdAt": "2025-05-10T00:00:00.000Z"
+    },
+    {
+      "id": "task-6",
+      "templateId": "template-1",
+      "name": "Review & Accept Company Policies",
+      "description": "Read and acknowledge all mandatory company policies",
+      "expandedDescription": "# Task: Review & Accept Company Policies\n\nWelcome aboard! As part of your onboarding, you must review and formally acknowledge the company's core policies. This is a mandatory, high-priority compliance requirement for all new employees.\n\n## Policies to Review\n\n### 1. IT Security Policy\n- Covers acceptable use of company devices and networks\n- Password management and multi-factor authentication requirements\n- Reporting security incidents and phishing attempts\n\n### 2. Data Privacy Policy\n- How the company handles personal and customer data\n- Your responsibilities under data protection regulations\n- Procedures for handling confidential information\n\n### 3. Code of Conduct\n- Workplace behavior expectations and professional standards\n- Conflict of interest guidelines\n- Reporting concerns and whistleblower protections\n\n## Deliverables\n1. **Signed IT Security Policy acknowledgment**\n2. **Signed Data Privacy Policy acknowledgment**\n3. **Signed Code of Conduct acknowledgment**\n\nReview each policy carefully, then sign the digital acknowledgment forms on the HR portal.",
+      "deliverables": [
+        "Signed IT Security Policy acknowledgment",
+        "Signed Data Privacy Policy acknowledgment",
+        "Signed Code of Conduct acknowledgment"
+      ],
+      "assignedTo": "7",
+      "difficulty": 1,
+      "priority": 5,
+      "estimatedEffort": 1,
+      "status": "completed",
+      "dependencies": [],
+      "startDate": "2025-05-15T00:00:00.000Z",
+      "dueDate": "2025-05-16T00:00:00.000Z",
+      "completedDate": "2025-05-15T00:00:00.000Z",
+      "isOnTime": true,
+      "attachments": [],
+      "createdBy": "5",
+      "createdAt": "2025-05-10T00:00:00.000Z",
+      "completionNotes": "All policies reviewed and acknowledged. Raised a question about remote work security guidelines which was clarified by the manager.",
+      "reviewId": "review-2"
+    },
+    {
+      "id": "task-7",
+      "templateId": "template-3",
+      "name": "Complete Mandatory Compliance Training",
+      "description": "Finish all required compliance training courses and pass assessments",
+      "expandedDescription": "# Task: Complete Mandatory Compliance Training\n\nComplete the required set of compliance training courses on the company Learning Management System (LMS). Each course includes an assessment that you must pass.\n\n## Courses to Complete\n\n### 1. Information Security Awareness (90 min)\n- Topics: Phishing, password security, secure file sharing\n- Assessment: 20 questions, 80% minimum to pass\n\n### 2. Anti-Harassment & Workplace Respect (60 min)\n- Topics: Recognizing harassment, reporting, inclusive workplace\n- Assessment: Scenario-based, 100% required to pass\n\n### 3. Workplace Health & Safety (45 min)\n- Topics: Emergency procedures, fire safety, ergonomics\n- Assessment: 15 questions, 85% minimum to pass\n\n### 4. Data Handling & GDPR Fundamentals (60 min)\n- Topics: Data classification, GDPR rights, breach procedures\n- Assessment: 25 questions, 80% minimum to pass\n\n## Deliverables\n1. **Training completion certificates** from each course\n2. **Post-training assessment scores** meeting minimum requirements\n3. **Signed training acknowledgment form**",
+      "deliverables": [
+        "Training completion certificates",
+        "Post-training assessment scores",
+        "Signed training acknowledgment form"
+      ],
+      "assignedTo": "7",
+      "difficulty": 2,
+      "priority": 4,
+      "estimatedEffort": 3,
+      "status": "completed",
+      "dependencies": [
+        "task-6"
+      ],
+      "startDate": "2025-05-16T00:00:00.000Z",
+      "dueDate": "2025-05-21T00:00:00.000Z",
+      "completedDate": "2025-05-20T00:00:00.000Z",
+      "isOnTime": true,
+      "attachments": [],
+      "createdBy": "5",
+      "createdAt": "2025-05-10T00:00:00.000Z",
+      "completionNotes": "All four courses completed. Scores: Security 95%, Anti-Harassment 100%, Safety 90%, GDPR 88%. Certificates downloaded.",
+      "reviewId": "review-3"
+    },
+    {
+      "id": "task-8",
+      "templateId": "template-2",
+      "name": "Set Up Workstation & System Access",
+      "description": "Configure laptop, VPN, email, and get access to all required internal tools",
+      "expandedDescription": "# Task: Set Up Workstation & System Access\n\nGet your workstation fully configured and request access to all internal systems you'll need for your role.\n\n## Steps\n\n### 1. Laptop Setup\n- Complete initial OS setup with provided credentials\n- Install required software from the approved software portal\n- Configure display settings and peripherals\n\n### 2. VPN & Remote Access\n- Install and configure VPN client\n- Set up multi-factor authentication\n- Test remote connectivity\n\n### 3. Email & Communication\n- Set up email with company signature template\n- Configure Teams/Slack and join team channels\n- Update your profile information\n\n### 4. Tool Access Requests\n- Submit access requests via IT portal for: HR Portal, Time & Attendance, Expense System, Knowledge Base\n\n## Deliverables\n1. **Workstation setup confirmation**\n2. **VPN and remote access configured**\n3. **All required tool access verified**",
+      "deliverables": [
+        "Workstation setup confirmation",
+        "VPN and remote access configured",
+        "All required tool access verified"
+      ],
+      "assignedTo": "7",
+      "difficulty": 2,
+      "priority": 5,
+      "estimatedEffort": 2,
+      "status": "in-progress",
+      "dependencies": [
+        "task-6"
+      ],
+      "startDate": "2025-05-16T00:00:00.000Z",
+      "dueDate": "2025-05-19T00:00:00.000Z",
+      "attachments": [],
+      "createdBy": "5",
+      "createdAt": "2025-05-10T00:00:00.000Z"
+    },
+    {
+      "id": "task-9",
+      "templateId": "template-4",
+      "name": "Team Introduction & Orientation Meetings",
+      "description": "Attend orientation and schedule intro meetings with key team members",
+      "expandedDescription": "# Task: Team Introduction & Orientation Meetings\n\nGet to know your team, understand the organizational structure, and build relationships that will support your success.\n\n## What You Need To Do\n\n### 1. Company Orientation Session\n- Attend the scheduled company orientation (check your calendar)\n- Learn about company history, values, and culture\n- Meet other new hires\n\n### 2. 1:1 Meetings with Team Members\n- Schedule 30-minute intro meetings with at least 5 team members\n- Prepare a brief self-introduction\n- Ask about their role, how you'll work together, and tips for new hires\n\n### 3. Communication Channels\n- Join all relevant team channels on Slack/Teams\n- Introduce yourself in the team general channel\n- Subscribe to relevant mailing lists\n\n## Deliverables\n1. **Completed intro meetings with team members**\n2. **Orientation session attendance record**\n3. **Team communication channels joined**",
+      "deliverables": [
+        "Completed intro meetings with team members",
+        "Orientation session attendance record",
+        "Team communication channels joined"
+      ],
+      "assignedTo": "7",
+      "difficulty": 2,
+      "priority": 3,
+      "estimatedEffort": 3,
+      "status": "assigned",
+      "dependencies": [
+        "task-8"
+      ],
+      "startDate": "2025-05-20T00:00:00.000Z",
+      "dueDate": "2025-05-25T00:00:00.000Z",
+      "attachments": [],
+      "createdBy": "5",
+      "createdAt": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "id": "task-10",
+      "templateId": "template-6",
+      "name": "Role-Specific Onboarding: Engineering",
+      "description": "Complete engineering-specific onboarding including codebase walkthrough, dev environment setup, and first code contribution",
+      "expandedDescription": "# Task: Role-Specific Onboarding — Engineering\n\nNow that you've completed the general onboarding tasks, it's time to dive into your role-specific onboarding. This task focuses on getting you productive as an engineer within the team.\n\n## What You Need To Do\n\n### 1. Development Environment Deep Dive (Day 1-2)\n- Clone the team's main repositories\n- Follow the setup guide in each repo's README\n- Build and run the application locally\n- Verify all tests pass in your local environment\n\n### 2. Codebase Walkthrough with Mentor (Day 2-3)\n- Schedule a 1-hour codebase walkthrough with your assigned mentor\n- Understand the architecture, key modules, and coding conventions\n- Review the team's branching strategy and PR guidelines\n- Document any questions for follow-up\n\n### 3. Shadow Session (Day 3-4)\n- Shadow a senior engineer for half a day\n- Observe their workflow, tools usage, and communication patterns\n- Attend a code review or sprint planning session together\n- Write a brief summary of what you learned\n\n### 4. First Contribution (Day 4-5)\n- Pick a \"good first issue\" from the team's backlog\n- Create a branch, implement the fix/feature\n- Submit a pull request following team guidelines\n- Address code review feedback\n\n## Deliverables\n1. **Role-specific training completion** — Confirmation of dev environment setup and codebase walkthrough\n2. **Shadow session summary** — Brief notes on what you observed and learned\n3. **First contribution or deliverable in role** — Link to your first merged pull request",
+      "deliverables": [
+        "Role-specific training completion",
+        "Shadow session summary",
+        "First contribution or deliverable in role"
+      ],
+      "assignedTo": "7",
+      "difficulty": 3,
+      "priority": 3,
+      "estimatedEffort": 5,
+      "status": "assigned",
+      "dependencies": [
+        "task-8",
+        "task-9"
+      ],
+      "startDate": "2025-05-26T00:00:00.000Z",
+      "dueDate": "2025-06-02T00:00:00.000Z",
+      "attachments": [],
+      "createdBy": "5",
+      "createdAt": "2025-05-14T00:00:00.000Z"
+    },
+    {
+      "id": "2z13iyj",
+      "templateId": "template-1",
+      "name": "Company Policies & Compliance Acknowledgment",
+      "description": "Review and accept all mandatory company policies including IT security, data privacy, code of conduct, and workplace safety regulations",
+      "expandedDescription": "# Company Policies & Compliance Acknowledgment\nThis task involves reviewing and accepting all mandatory company policies, including IT security, data privacy, code of conduct, and workplace safety regulations. Given its moderate difficulty and high priority, it's essential to complete this task efficiently within the allocated day.\n\n## Importance of Compliance\nCompleting this task is crucial as it ensures you understand and adhere to the company's core policies, which are vital for maintaining a secure, respectful, and productive work environment. Your acknowledgment of these policies is a significant step in aligning with the company's values and legal requirements, which is why it has been assigned a high priority.\n\n## Step-by-Step Approach\nTo complete this task, follow these steps:\n1. **Review IT Security Policy**: Start by thoroughly reading the IT security policy document. Pay close attention to sections related to password management, data encryption, and incident reporting. Consider how these policies apply to your daily work activities.\n2. **Review Data Privacy Policy**: Next, review the data privacy policy, focusing on how personal and sensitive data should be handled, stored, and shared. Understand your role in protecting data privacy.\n3. **Review Code of Conduct**: The code of conduct outlines the expected behavior and ethical standards within the company. Read through this document carefully, noting any sections that directly relate to your position or interactions with colleagues, clients, or partners.\n4. **Review Workplace Safety Regulations**: Finally, review the workplace safety regulations, which cover physical and psychological well-being at work. Familiarize yourself with emergency procedures, health and safety protocols, and how to report hazards or incidents.\n\n## Creating Deliverables\nWhen preparing your acknowledgments, consider the following:\n- **Signed IT Security Policy Acknowledgment**: Ensure you understand and can apply the main principles of IT security in your work. Your acknowledgment should reflect your commitment to adhering to these principles.\n- **Signed Data Privacy Policy Acknowledgment**: Confirm that you comprehend the data privacy policy and are willing to follow its guidelines in handling sensitive information.\n- **Signed Code of Conduct Acknowledgment**: Your acknowledgment should indicate that you have read, understood, and will uphold the code of conduct, adhering to the company's ethical standards.\n\n## Final Considerations\nAs you complete this task, remember that your understanding and acceptance of these policies are fundamental to your role within the company. If you have any questions or need clarification on any policy, do not hesitate to reach out to your supervisor or HR representative. Your diligence in completing this task will contribute to a positive and compliant work environment.",
+      "deliverables": [
+        "Signed IT Security Policy acknowledgment",
+        "Signed Data Privacy Policy acknowledgment",
+        "Signed Code of Conduct acknowledgment"
+      ],
+      "assignedTo": "fdc8cdg",
+      "difficulty": 3,
+      "priority": 4,
+      "estimatedEffort": 2,
+      "status": "completed",
+      "dependencies": [],
+      "startDate": "2026-04-30T12:07:16.234Z",
+      "dueDate": "2026-05-01T12:07:16.234Z",
+      "attachments": [],
+      "createdBy": "2",
+      "createdAt": "2026-04-30T12:07:37.400Z",
+      "completedDate": "2026-04-30T12:10:48.240Z",
+      "isOnTime": true,
+      "reviewId": "jurpp6z"
+    },
+    {
+      "id": "2b4skay",
+      "templateId": "template-2",
+      "name": "IT Setup & System Access",
+      "description": "Set up workstation, request necessary software licenses, configure VPN, email, and get access to all required internal tools and systems",
+      "expandedDescription": "# Task: IT Setup & System Access\nThis task is designed to ensure you have a fully functional workstation and access to all necessary internal tools and systems. Given its moderate difficulty and high priority, it's essential to approach this task methodically to complete it within the allocated 2 days.\n\n## Importance and Context\nSetting up your IT environment correctly is crucial for your productivity and ability to perform your duties effectively. This task has been assigned a high priority because having the right tools and access from the outset will significantly impact your ability to contribute to the team and meet project deadlines. By completing this task, you will be well-equipped to handle your responsibilities and integrate smoothly into the team's workflow.\n\n## Step-by-Step Approach\n1. **Workstation Setup**: Begin by setting up your workstation. This includes unpacking and physically setting up your computer, monitor, keyboard, and any other provided equipment. Ensure all devices are properly connected and powered on.\n2. **Request Necessary Software Licenses**: Identify the software tools required for your role and submit a request for the necessary licenses. This may involve contacting the IT department or using an internal portal for software requests. Be sure to include your name, role, and the specific software needed.\n3. **Configure VPN and Email**: Configure your VPN (Virtual Private Network) to enable secure remote access to the company's network. Follow the provided guidelines or reach out to the IT support team for assistance. Additionally, set up your company email account on your workstation and mobile devices, ensuring you can send and receive emails.\n4. **Access to Internal Tools and Systems**: Compile a list of all internal tools and systems you need access to, based on your role and responsibilities. Reach out to the IT department or system administrators to request access. Keep a record of the tools and systems you've requested access to, for tracking purposes.\n\n## Deliverables\n- **Workstation Setup Confirmation**: Document the successful setup of your workstation, including the operating system version, any installed software, and confirmation that all hardware is functioning correctly.\n- **VPN and Remote Access Configured**: Verify that your VPN is correctly configured and test remote access to ensure you can securely connect to the company network from outside the office.\n- **All Required Tool Access Verified**: Create a checklist of all internal tools and systems you need to access. Verify that you have successfully accessed each one, noting any issues or pending requests.\n\n## Guidance and Tips\nWhen approaching this task, prioritize clarity and organization. Keep detailed notes of your progress, especially when requesting access to tools and systems or configuring technical settings like VPN. Don't hesitate to reach out to the IT support team or your supervisor if you encounter any difficulties. Your thoroughness in completing this task will lay a solid foundation for your future work and ensure you're well-integrated into the company's technical environment.",
+      "deliverables": [
+        "Workstation setup confirmation",
+        "VPN and remote access configured",
+        "All required tool access verified",
+        "Please provide the screenshot of this"
+      ],
+      "assignedTo": "5f5b7a8",
+      "difficulty": 3,
+      "priority": 4,
+      "estimatedEffort": 2,
+      "status": "completed",
+      "dependencies": [],
+      "startDate": "2026-04-30T12:22:51.369Z",
+      "dueDate": "2026-05-02T12:22:51.369Z",
+      "attachments": [
+        "https://github.com/ai-solution-eng/ai-solution-demos/tree/main/onboarding-buddy"
+      ],
+      "createdBy": "2",
+      "createdAt": "2026-04-30T12:23:08.480Z",
+      "completionNotes": "Done, please review ",
+      "completedDate": "2026-04-30T12:27:47.286Z",
+      "isOnTime": true
+    }
+  ],
+  "taskReviews": [
+    {
+      "id": "review-1",
+      "taskId": "task-1",
+      "assignedTo": "3",
+      "status": "completed",
+      "score": 9,
+      "notes": "All three policies reviewed and acknowledged on time. The new hire demonstrated good attention to detail by asking a clarifying question about the remote access section of the IT Security Policy. Well done!",
+      "createdBy": "2",
+      "createdAt": "2025-05-15T00:00:00.000Z",
+      "completedDate": "2025-05-16T00:00:00.000Z"
+    },
+    {
+      "id": "review-2",
+      "taskId": "task-6",
+      "assignedTo": "6",
+      "status": "completed",
+      "score": 10,
+      "notes": "Excellent work! All policies reviewed thoroughly. The new hire raised a thoughtful question about remote work security guidelines which shows engagement with the material. Completed ahead of schedule.",
+      "createdBy": "5",
+      "createdAt": "2025-05-15T00:00:00.000Z",
+      "completedDate": "2025-05-16T00:00:00.000Z"
+    },
+    {
+      "id": "review-3",
+      "taskId": "task-7",
+      "assignedTo": "6",
+      "status": "in-progress",
+      "notes": "Reviewing training certificates and assessment scores. Initial check shows all courses completed with scores above minimum thresholds. Need to verify the GDPR fundamentals certificate.",
+      "createdBy": "6",
+      "createdAt": "2025-05-20T00:00:00.000Z"
+    },
+    {
+      "id": "review-4",
+      "taskId": "task-2",
+      "assignedTo": "3",
+      "status": "assigned",
+      "notes": "",
+      "createdBy": "3",
+      "createdAt": "2025-05-18T00:00:00.000Z"
+    },
+    {
+      "id": "jurpp6z",
+      "taskId": "2z13iyj",
+      "assignedTo": "2",
+      "status": "completed",
+      "notes": "Its good ",
+      "createdBy": "2",
+      "createdAt": "2026-04-30T12:07:37.400Z",
+      "score": 10,
+      "completedDate": "2026-04-30T12:20:53.496Z"
+    }
+  ],
+  "taskDependencies": [
+    {
+      "taskId": "task-2",
+      "dependsOnTaskId": "task-1"
+    },
+    {
+      "taskId": "task-3",
+      "dependsOnTaskId": "task-1"
+    },
+    {
+      "taskId": "task-4",
+      "dependsOnTaskId": "task-2"
+    },
+    {
+      "taskId": "task-7",
+      "dependsOnTaskId": "task-6"
+    },
+    {
+      "taskId": "task-8",
+      "dependsOnTaskId": "task-6"
+    },
+    {
+      "taskId": "task-9",
+      "dependsOnTaskId": "task-8"
+    },
+    {
+      "taskId": "task-10",
+      "dependsOnTaskId": "task-8"
+    },
+    {
+      "taskId": "task-10",
+      "dependsOnTaskId": "task-9"
+    }
+  ]
+}
